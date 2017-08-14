@@ -92,24 +92,24 @@ https://github.com/kartelera/shadowsocks-rss/wiki/config.json
 
 ### 自启动
 
-System startup script
+[System startup script](https://github.com/kartelera/shadowsocks-rss/wiki/System-startup-script)
 
-### 客户端
+## 客户端
 
 注：以下客户端中有： windows客户端和python版客户端，ShadowsocksX-NG（macOS客户端之一）， Android客户端，Shadowrocket（iOS客户端之一，iTunes售价$3美元/￥18人民币）， 可以使用SSR特性，其他原版客户端只能以兼容的方式连接SSR服务器（SSR可兼容SS客户端）。
 
-* [Windows](https://github.com/shadowsocksrr/shadowsocksr-csharp) /[OS X](https://github.com/shadowsocks/shadowsocks-iOS/wiki/Shadowsocks-for-OSX-Help) / [ShadowsocksX-NG](https://github.com/yichengchen/ShadowsocksX-R)  
-*   
-*   
-*   
+* [Windows](https://github.com/shadowsocksrr/shadowsocksr-csharp) / [OS X](https://github.com/shadowsocks/shadowsocks-iOS/wiki/Shadowsocks-for-OSX-Help) / [ShadowsocksX-NG](https://github.com/yichengchen/ShadowsocksX-R)  
+* [Linux python](https://github.com/shadowsocksrr/shadowsocksr) / [Linux Qt](https://github.com/librehat/shadowsocks-qt5)
+* [Android](https://github.com/shadowsocksrr/shadowsocksr-android) / [iOS](https://github.com/shadowsocks/shadowsocks-iOS/wiki/Help) / [Shadowrocket](https://itunes.apple.com/us/app/shadowrocket/id932747118)
+* [OpenWRT](https://github.com/shadowsocks/openwrt-shadowsocks)
 
 OSX上可使用GoAgentX的SSR插件。在你本地的 PC 或手机上使用图形客户端。具体使用参见它们的使用说明。
 
-也可以直接使用 Python 版客户端（命令行）。
+也可以直接使用 [Python](https://github.com/kartelera/shadowsocks-rss/wiki/Python-client-setup-(Mult-language)) 版客户端（命令行）。
 
 ### 其它加密支持
 
-安装libsodium即可支持 salsa20, chacha20, chacha20-ietf 加密（暂不支持AEAD）
+安装[libsodium](https://github.com/kartelera/shadowsocks-rss/wiki/libsodium)即可支持 salsa20, chacha20, chacha20-ietf 加密（暂不支持[AEAD](https://github.com/onelogin/aead)）
 
 ### 其它异常
 
