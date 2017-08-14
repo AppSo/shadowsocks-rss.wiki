@@ -21,7 +21,7 @@ ubuntu/debian：
 
 ## 获取源代码
 
-`git clone -b manyuser https://github.com/Ssrbackup/shadowsocksr.git`
+`git clone -b manyuser https://github.com/kartelera/shadowsocksr.git`
 
 执行完毕后此目录会新建一个shadowsocksr目录，其中根目录的是多用户版（即数据库版，个人用户请忽略这个），子目录中的是单用户版(即shadowsocksr/shadowsocks)。
 
@@ -42,12 +42,12 @@ ubuntu/debian：
 
 #### 快速运行
 
-    python server.py -p 443 -k password -m aes-256-cfb -O auth_sha1_v4 -o http_simple
+    python server.py -p 443 -k password -m none -O auth_chain_b -o tls1.2_ticket_auth
     #说明：-p 端口 -k 密码  -m 加密方式 -O 协议插件 -o 混淆插件
 
 如果要后台运行：
 
-    python server.py -p 443 -k password -m aes-256-cfb -O auth_sha1_v4 -o http_simple -d start
+    python server.py -p 443 -k password -m none -O auth_chain_b -o tls1.2_ticket_auth -d start
 
 如果要停止/重启：
 
