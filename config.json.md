@@ -84,3 +84,26 @@ dns_ipv6参数说明：
         },  
 
 如果要为每个端口配置不同的混淆协议，请写入以下配置：
+
+    {
+        "server":"0.0.0.0",
+        "server_ipv6":"::",
+        "local_address":"127.0.0.1",
+        "local_port":1080,
+        "port_password":{
+            "8388":{"protocol":"auth_simple", "password":"abcde", "obfs":"http_simple", "obfs_param":""},
+            "8389":{"protocol":"origin", "password":"abcde"}
+        },
+        "timeout":300,
+        "method":"aes-256-cfb",
+        "protocol": "auth_sha1_compatible",
+        "protocol_param": "",
+        "obfs": "http_simple_compatible",
+        "obfs_param": "",
+        "redirect": "",
+        "dns_ipv6": false,
+        "fast_open": false,
+        "workers": 1
+    }
+
+按格式修改端口、密码以及混淆协议。也可以和以前的格式混合使用，如果某个端口不配置混淆协议，则会使用下面的默认"obfs"配置。
