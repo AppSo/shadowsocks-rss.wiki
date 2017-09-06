@@ -21,7 +21,7 @@ ubuntu/debian：
 
 ## 获取源代码
 
-`git clone -b manyuser https://github.com/kartelera/shadowsocksr.git`
+`git clone -b manyuser https://github.com/appso/shadowsocksr.git`
 
 执行完毕后此目录会新建一个shadowsocksr目录，其中根目录的是多用户版（即数据库版，个人用户请忽略这个），子目录中的是单用户版(即shadowsocksr/shadowsocks)。
 
@@ -63,7 +63,7 @@ ubuntu/debian：
 
 如果你的ss目录是`~/shadowsocksr`，进入这里  
 修改`user-config.json`中的`server_port`，`password`等字段，具体可参见：  
-https://github.com/kartelera/shadowsocks-rss/wiki/config.json  
+https://github.com/appso/shadowsocks-rss/wiki/config.json  
 
 运行子目录内的server.py：  
 
@@ -92,7 +92,7 @@ https://github.com/kartelera/shadowsocks-rss/wiki/config.json
 
 ### 自启动
 
-[System startup script](https://github.com/kartelera/shadowsocks-rss/wiki/System-startup-script)
+[System startup script](https://github.com/appso/shadowsocks-rss/wiki/System-startup-script)
 
 ## 客户端
 
@@ -105,14 +105,14 @@ https://github.com/kartelera/shadowsocks-rss/wiki/config.json
 
 OSX上可使用GoAgentX的SSR插件。在你本地的 PC 或手机上使用图形客户端。具体使用参见它们的使用说明。
 
-也可以直接使用 [Python](https://github.com/kartelera/shadowsocks-rss/wiki/Python-client-setup-(Mult-language)) 版客户端（命令行）。
+也可以直接使用 [Python](https://github.com/appso/shadowsocks-rss/wiki/Python-client-setup-(Mult-language)) 版客户端（命令行）。
 
 ### 其它加密支持
 
-安装[libsodium](https://github.com/kartelera/shadowsocks-rss/wiki/libsodium)即可支持 salsa20, chacha20, chacha20-ietf 加密（暂不支持[AEAD](https://github.com/onelogin/aead)）
+安装[libsodium](https://github.com/appso/shadowsocks-rss/wiki/libsodium)即可支持 salsa20, chacha20, chacha20-ietf 加密（暂不支持[AEAD](https://github.com/onelogin/aead)）
 
 ### 其它异常
 
 如果你的服务端python版本在2.6以下，那么必须更新python到2.6.x或2.7.x版本  
 
-其它参见 https://github.com/kartelera/shadowsocks-rss/wiki/ulimit
+其它参见 https://github.com/appso/shadowsocks-rss/wiki/ulimit
