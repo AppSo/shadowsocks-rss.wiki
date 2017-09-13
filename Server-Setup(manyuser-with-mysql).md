@@ -142,7 +142,7 @@ python server.py
 git pull
 ```
 
-成功后重启ssr服务
+成功后重启 ssr 服务
 
 ## 其它异常
 
@@ -154,6 +154,6 @@ git pull
 
 然后重启数据库
 
-其它重要配置
+## 其它重要配置
 
 参见 https://github.com/AppSo/shadowsocks-rss/wiki/ulimit
