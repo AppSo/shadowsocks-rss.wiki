@@ -78,7 +78,7 @@ python mujson_mgr.py
 ./stop.sh
 ```
 
-注：通过脚本运行默认日志会保存在根目录的 ssserver.log，可手动查看。
+注：通过脚本运行默认日志会保存在根目录的 `ssserver.log`，可手动查看。
 
 ## 更新源代码
 
