@@ -1,4 +1,4 @@
-配置文件各项说明  
+# 配置文件各项说明  
 
 各选项说明（注意，你应该修改使用 initcfg.sh 脚本初始化后的 user-config.json）：
 
@@ -33,7 +33,8 @@ additional_ports	|additional ports for multiuser mode	|多用户模式下配置�
 speed_limit_per_con	|rate limit for each connection	|单连接限速，单位KB
 speed_limit_per_user	|rate limit for each user	|单用户限速，单位KB
 
-其中各 protocol 与 obfs 介绍参见：  
+其中各 protocol 与 obfs 介绍参见：[混淆插件说明](https://github.com/AppSo/shadowsocks-rss/wiki/obfs)
+
 注：客户端的 protocol 和 obfs 配置必须与服务端的一致，除非服务端配置为兼容插件。
 
 redirect 参数说明：
@@ -43,6 +44,17 @@ redirect 参数说明：
 dns_ipv6 参数说明：
 
 为 true 则指定服务器优先使用 IPv6 地址。仅当服务器能访问 IPv6 地址时可以用，否则会导致有 IPv6 地址的网站无法打开。
+
+black_hostname_list 参数说明：
+
+此参数值为一个由英文 `,` 分隔的字符串。
+例如，防止百度定位泄露真实位置的设置方法：
+
+```
+"black_hostname_list": "map.baidu.com,imap.baidu.com,shifen.com",
+```
+
+其中每一个域名都为域名后缀，即 `map.baidu.com` 就匹配 `api.map.baidu.com`、`offnavi.map.baidu.com`、`ulog.imap.baidu.com`。
 
 一般情况下，只需要修改以下五项即可：
 
