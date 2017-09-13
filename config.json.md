@@ -1,6 +1,6 @@
 配置文件各项说明  
 
-各选项说明（注意，你应该修改使用initcfg.sh脚本初始化后的user-config.json）：
+各选项说明（注意，你应该修改使用 initcfg.sh 脚本初始化后的 user-config.json）：
 
 Name | Explanation | 中文说明
 ---- | ----------- | -------
@@ -33,16 +33,16 @@ additional_ports	|additional ports for multiuser mode	|多用户模式下配置�
 speed_limit_per_con	|rate limit for each connection	|单连接限速，单位KB
 speed_limit_per_user	|rate limit for each user	|单用户限速，单位KB
 
-其中各protocol与obfs介绍参见：  
-注：客户端的protocol和obfs配置必须与服务端的一致，除非服务端配置为兼容插件。
+其中各 protocol 与 obfs 介绍参见：  
+注：客户端的 protocol 和 obfs 配置必须与服务端的一致，除非服务端配置为兼容插件。
 
-redirect参数说明：
+redirect 参数说明：
 
-值为空字符串或一个列表，若为列表示例如 `"redirect":["bing.com", "cloudflare.com:443"]`，作用是在连接方的数据不正确的时候，把数据重定向到列表中的其中一个地址和端口（不写端口则视为80），以伪装为目标服务器。
+值为空字符串或一个列表，若为列表示例如 `"redirect":["bing.com", "cloudflare.com:443"]`，作用是在连接方的数据不正确的时候，把数据重定向到列表中的其中一个地址和端口（不写端口则视为 80），以伪装为目标服务器。
 
-dns_ipv6参数说明：
+dns_ipv6 参数说明：
 
-为true则指定服务器优先使用IPv6地址。仅当服务器能访问IPv6地址时可以用，否则会导致有IPv6地址的网站无法打开。
+为 true 则指定服务器优先使用 IPv6 地址。仅当服务器能访问 IPv6 地址时可以用，否则会导致有 IPv6 地址的网站无法打开。
 
 一般情况下，只需要修改以下五项即可：
 
@@ -106,4 +106,4 @@ dns_ipv6参数说明：
         "workers": 1
     }
 
-按格式修改端口、密码以及混淆协议。也可以和以前的格式混合使用，如果某个端口不配置混淆协议，则会使用下面的默认"obfs"配置。
+按格式修改端口、密码以及混淆协议。也可以和以前的格式混合使用，如果某个端口不配置混淆协议，则会使用下面的默认 "obfs" 配置。
