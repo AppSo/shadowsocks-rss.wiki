@@ -1,12 +1,12 @@
 ## 在 Windows 上安装服务端 / 客户端
 
-* 安装 Python
+* 安装 [Python](https://www.python.org/downloads/windows/)
 
 ![](https://raw.githubusercontent.com/wiki/appso/shadowsocks-rss/python.png)
 
-* 安装 OpenSSL for Windows
+* 安装 [OpenSSL for Windows](https://slproweb.com/products/Win32OpenSSL.html)
 
-* 安装 git 或手动下载 zip 源码包
+* 安装 [git](http://git-scm.com/download/) 或手动下载 zip 源码包
 
 ## 获取源代码
 
@@ -28,6 +28,8 @@ cd shadowsocksr/shadowsocks
 python server.py -s server_ip -p 443 -k password -m aes-256-cfb -o http_simple
 #说明：-p 端口 -k 密码  -m 加密方式 -o 混淆插件
 ```
+
+用 `-h` 查看所有参数
 
 ### 通过配置文件运行
 
@@ -77,6 +79,8 @@ python server.py
 python local.py -s server_ip -p 443 -k password -m aes-256-cfb -o http_simple
 #说明：-p 端口 -k 密码  -m 加密方式 -o 混淆插件
 ```
+
+用 `-h` 查看所有参数
 
 ### 通过配置文件运行
 
