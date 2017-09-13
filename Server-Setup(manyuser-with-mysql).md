@@ -1,6 +1,6 @@
 # ShadowsocksR 多用户版安装教程
 
-注：多用户版需配合 ss-panel 等前端使用
+注：多用户版需配合 [ss-panel](https://github.com/orvice/ss-panel) 等前端使用
 
 以下命令均以 `root` 用户执行，或 `sudo` 方式执行
 
