@@ -18,8 +18,8 @@
 
 * remoteproxy： 经过 SSR 服务器连接
 * localproxy： 经过本地代理连接，或没有配置本地代理时使用直连连接
-* direct: 直连连接
-* reject: 拒绝连接
+* direct:：直连连接
+* reject:：拒绝连接
 
 ### 域名规则
 
