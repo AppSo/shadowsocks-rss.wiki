@@ -2,4 +2,6 @@
 
 打开你的 Internet 选项，找到如下页面
 
+![](https://raw.githubusercontent.com/wiki/appso/shadowsocks-rss/ssie.png)
+
 在红框处取消打钩，然后重启 IE 或 MS edge 即可
