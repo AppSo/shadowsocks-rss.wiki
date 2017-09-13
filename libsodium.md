@@ -1,8 +1,8 @@
 # 安装libsodium
 
-如果要使用 salsa20 或 chacha20 或 chacha20-ietf 算法，请安装 libsodium :
+如果要使用 salsa20 或 chacha20 或 chacha20-ietf 算法，请安装 [libsodium](https://github.com/jedisct1/libsodium) :
 
-centos：
+CentOS：
 
 ```
 yum install epel-release
@@ -20,7 +20,7 @@ echo /usr/local/lib > /etc/ld.so.conf.d/usr_local_lib.conf
 ldconfig
 ```
 
-ubuntu/debian：
+Ubuntu / debian：
 
 ```
 apt-get install build-essential
