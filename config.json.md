@@ -32,6 +32,7 @@ out_bindv6	|force bind this IPv6 IP	|强制绑定此IPv6地址
 additional_ports	|additional ports for multiuser mode	|多用户模式下配置额外端口
 speed_limit_per_con	|rate limit for each connection	|单连接限速，单位KB
 speed_limit_per_user	|rate limit for each user	|单用户限速，单位KB
+black_hostname_list	|hostname black list	|DNS黑名单
 
 其中各 protocol 与 obfs 介绍参见：[混淆插件说明](https://github.com/AppSo/shadowsocks-rss/wiki/obfs)
 
